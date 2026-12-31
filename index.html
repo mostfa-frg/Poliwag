@@ -54,7 +54,7 @@
       padding: 36px 20px 80px;
     }
 
-    .wrap { max-width: 960px; margin: 0 auto; }
+    .wrap { max-width: 1180px; margin: 0 auto; }
 
     /* Hero */
     .hero {
@@ -223,13 +223,24 @@
     /* Cards */
     .cards { display: flex; flex-direction: column; gap: 20px; }
     .card {
-      background: var(--surface);
+      background: linear-gradient(145deg, rgba(26, 36, 28, 0.42), var(--surface) 38%);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 22px 24px;
-      transition: border-color 0.2s;
+      transition: border-color 0.2s, background 0.2s, transform 0.2s;
     }
-    .card:hover { border-color: var(--border-strong); }
+    .card:hover { border-color: var(--border-strong); background: linear-gradient(145deg, rgba(31, 44, 33, 0.58), var(--surface) 42%); }
+
+    /* Two-column evidence layout on wide screens; single-block cards stay full width. */
+    .card:has(.block.exclusion), .card:has(.block.bot) {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
+      gap: 12px;
+    }
+    .card-head, .receipts, .roast, .card > details { grid-column: 1 / -1; }
+    .card:has(.block.exclusion) > .block,
+    .card:has(.block.bot) > .block { margin-bottom: 0; min-width: 0; }
 
     .card-head {
       display: flex;
@@ -430,12 +441,20 @@
       color: var(--muted);
     }
 
+    @media (max-width: 900px) {
+      .wrap { max-width: 100%; }
+      .card:has(.block.exclusion), .card:has(.block.bot) { grid-template-columns: 1fr; }
+      .card:has(.block.exclusion) > .block,
+      .card:has(.block.bot) > .block { grid-column: 1 / -1; }
+    }
+
     @media (max-width: 720px) {
       body { padding: 18px 12px 60px; }
       .hero { padding: 22px 18px; }
       .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .stats-grid .stat.total { grid-column: span 2; }
       .card { padding: 18px 15px; }
+      .card:has(.block.exclusion), .card:has(.block.bot) { gap: 10px; }
       .diff-row { grid-template-columns: 1fr; gap: 3px; }
     }
   </style>
