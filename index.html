@@ -697,7 +697,64 @@
           </details>
         </article>
 
-        <!-- #04 NEEDS FIX -->
+        <!-- #05 NEEDS FIX -->
+        <article class="card" data-verdict="fix">
+          <div class="card-head">
+            <div class="head-left">
+              <div class="uuid-row">
+                <span class="card-num">#05</span>
+                <span class="unit-id">1ff315c3-2a93-4026-bb42-642e8b5c4976</span>
+                <button type="button" class="copy-btn" data-copy="1ff315c3-2a93-4026-bb42-642e8b5c4976">copy</button>
+              </div>
+              <div class="meta-line">
+                <span>Submitted 2026-12-13 07:37:33</span>
+                <span>Reviewed 2026-12-13 07:51:52</span>
+                <span class="turnaround">14m 19s turnaround</span>
+              </div>
+            </div>
+            <span class="badge okay">Needs fix (Okay) · 0.5</span>
+          </div>
+
+          <div class="block exclusion">
+            <div class="block-label">I excluded this file — note in my submission (verbatim)</div>
+            <p>Pre-recorded programme content, not a natural conversation. At 07:41 speaker-0 closes by thanking the viewers for the video and saying they need to make another video about the morning routine: "<bdi dir="rtl">بشكركم جدا على الفيديو ده... ونعمل له فيديو تاني. شكرا ليكم.</bdi>" The same speaker's earlier unit was returned by QA and excluded as Pre-recorded audio for the same reason.</p>
+          </div>
+
+          <div class="block note">
+            <div class="block-label">Reviewer's note (verbatim, complete)</div>
+            <p>Removed an extraneous hyphen from "<bdi dir="rtl">تقولـ</bdi>" in segment 0 (changing it to "<bdi dir="rtl">تقول</bdi>")</p>
+            <p>Removed an extraneous period following a question mark (<bdi dir="rtl">؟.</bdi>) in segment 0 (changing "<bdi dir="rtl">كام؟.</bdi>" to "<bdi dir="rtl">كام؟</bdi>")</p>
+            <p>Corrected Egyptian Arabic number spellings in segment 0 (changing "<bdi dir="rtl">اثنان</bdi>" to "<bdi dir="rtl">اتنين</bdi>" and "<bdi dir="rtl">ثلاثة</bdi>" to "<bdi dir="rtl">تلاتة</bdi>")</p>
+          </div>
+
+          <div class="receipts">
+            <span class="chip alert">My action: <strong>Excluded at 07:41 (unmentioned)</strong></span>
+            <span class="chip">Segments: <strong>9 → 9 (1 changed)</strong></span>
+            <span class="chip amber">All edits: <strong>Segment 1 (00:03.2) only</strong></span>
+          </div>
+
+          <div class="roast" lang="ar">
+            <span class="roast-tag">// Verdict</span>
+            <p>
+              هنا بقي قولت اتعلم من غلطي واعمل <code class="tok">exclude</code> لان دي كمان قفلت بنفس الجمله ال خدت فيلد عشانها "بشكركم جدا على الفيديو ده... ونعمل له فيديو تاني. شكرا ليكم." عملت <code class="tok">exclude</code> كـ <code class="tok">Pre-recorded audio</code>. المضحك بقي انه مجبش سيرة الـ <code class="tok">exclude</code> خالص، وركّز على شرطة في «تقولـ» ونقطة بعد «كام؟» ورقمين في أول سيجمنت، وادّاني <code class="tok">Needs fix (0.5)</code>.
+            </p>
+          </div>
+
+          <details class="diff-drawer">
+            <summary>Returned diff — 1 of 9 changed segments</summary>
+            <div class="diff-body">
+              <div class="diff-row">
+                <div class="diff-seg">Segment 1<span>00:03.2</span></div>
+                <div class="diff-detail">
+                  Note calls this 0-indexed seg 0. Hyphen removed, period after <code>؟</code> removed, «اثنان/ثلاثة» &rarr; «اتنين/تلاتة».
+                  <span class="ar-change">تقول- تسألها … كام؟. <span class="arrow">&rarr;</span> تقول تسألها … كام؟</span>
+                </div>
+              </div>
+            </div>
+          </details>
+        </article>
+
+<!-- #04 NEEDS FIX -->
         <article class="card" data-verdict="fix">
           <div class="card-head">
             <div class="head-left">
@@ -777,62 +834,7 @@
           </details>
         </article>
 
-        <!-- #05 NEEDS FIX -->
-        <article class="card" data-verdict="fix">
-          <div class="card-head">
-            <div class="head-left">
-              <div class="uuid-row">
-                <span class="card-num">#05</span>
-                <span class="unit-id">1ff315c3-2a93-4026-bb42-642e8b5c4976</span>
-                <button type="button" class="copy-btn" data-copy="1ff315c3-2a93-4026-bb42-642e8b5c4976">copy</button>
-              </div>
-              <div class="meta-line">
-                <span>Submitted 2026-12-13 07:37:33</span>
-                <span>Reviewed 2026-12-13 07:51:52</span>
-                <span class="turnaround">14m 19s turnaround</span>
-              </div>
-            </div>
-            <span class="badge okay">Needs fix (Okay) · 0.5</span>
-          </div>
-
-          <div class="block exclusion">
-            <div class="block-label">I excluded this file — note in my submission (verbatim)</div>
-            <p>Pre-recorded programme content, not a natural conversation. At 07:41 speaker-0 closes by thanking the viewers for the video and saying they need to make another video about the morning routine: "<bdi dir="rtl">بشكركم جدا على الفيديو ده... ونعمل له فيديو تاني. شكرا ليكم.</bdi>" The same speaker's earlier unit was returned by QA and excluded as Pre-recorded audio for the same reason.</p>
-          </div>
-
-          <div class="block note">
-            <div class="block-label">Reviewer's note (verbatim, complete)</div>
-            <p>Removed an extraneous hyphen from "<bdi dir="rtl">تقولـ</bdi>" in segment 0 (changing it to "<bdi dir="rtl">تقول</bdi>")</p>
-            <p>Removed an extraneous period following a question mark (<bdi dir="rtl">؟.</bdi>) in segment 0 (changing "<bdi dir="rtl">كام؟.</bdi>" to "<bdi dir="rtl">كام؟</bdi>")</p>
-            <p>Corrected Egyptian Arabic number spellings in segment 0 (changing "<bdi dir="rtl">اثنان</bdi>" to "<bdi dir="rtl">اتنين</bdi>" and "<bdi dir="rtl">ثلاثة</bdi>" to "<bdi dir="rtl">تلاتة</bdi>")</p>
-          </div>
-
-          <div class="receipts">
-            <span class="chip alert">My action: <strong>Excluded at 07:41 (unmentioned)</strong></span>
-            <span class="chip">Segments: <strong>9 → 9 (1 changed)</strong></span>
-            <span class="chip amber">All edits: <strong>Segment 1 (00:03.2) only</strong></span>
-          </div>
-
-          <div class="roast" lang="ar">
-            <span class="roast-tag">// Verdict</span>
-            <p>
-              هنا بقي قولت اتعلم من غلطي واعمل <code class="tok">exclude</code> لان دي كمان قفلت بنفس الجمله ال خدت فيلد عشانها "بشكركم جدا على الفيديو ده... ونعمل له فيديو تاني. شكرا ليكم." عملت <code class="tok">exclude</code> كـ <code class="tok">Pre-recorded audio</code>. المضحك بقي انه مجبش سيرة الـ <code class="tok">exclude</code> خالص، وركّز على شرطة في «تقولـ» ونقطة بعد «كام؟» ورقمين في أول سيجمنت، وادّاني <code class="tok">Needs fix (0.5)</code>.
-            </p>
-          </div>
-
-          <details class="diff-drawer">
-            <summary>Returned diff — 1 of 9 changed segments</summary>
-            <div class="diff-body">
-              <div class="diff-row">
-                <div class="diff-seg">Segment 1<span>00:03.2</span></div>
-                <div class="diff-detail">
-                  Note calls this 0-indexed seg 0. Hyphen removed, period after <code>؟</code> removed, «اثنان/ثلاثة» &rarr; «اتنين/تلاتة».
-                  <span class="ar-change">تقول- تسألها … كام؟. <span class="arrow">&rarr;</span> تقول تسألها … كام؟</span>
-                </div>
-              </div>
-            </div>
-          </details>
-        </article>
+        
 
         <!-- #06 NEEDS FIX (moved up) -->
         <article class="card" data-verdict="fix">
