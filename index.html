@@ -685,8 +685,7 @@
           <div class="roast" lang="ar">
             <span class="roast-tag">// Verdict</span>
             <p>
-              قبل ما أبدأ في الملف سألت بوت البروجيكت نفسه عن جملة الختام «ومحتاج فيديوهات تانية. شكرًا ليك.»، ورد عليا بالنص إن الجملة دي لوحدها مش كفاية عشان أعمل <code class="tok">exclude</code> طالما فيه محادثة لايف.
-              فكمّلت التفريغ ورجعلي <code class="tok">12 → 12</code> من غير ولا تعديل واحد — ومع ذلك المراجع ادّاني <code class="tok">Failed</code> وصفر على نفس الجملة!
+              قبل ما اسلم اليونت دي كنت سألت بوت البروجيكت نفسه عن جملة الختام دي «ومحتاج فيديوهات تانية. شكرًا ليك.»، ورد عليا بالنص إن الجملة دي لوحدها مش كفاية عشان أعمل <code class="tok">exclude</code> طالما فيه محادثة لايف. فكمّلت التفريغ ومع ذلك ادّاني <code class="tok">Failed</code> وقالي كان لازم تعمله <code class="tok">exclude</code> عشان نفس الجمله.
             </p>
           </div>
 
@@ -731,8 +730,7 @@
           <div class="roast" lang="ar">
             <span class="roast-tag">// Verdict</span>
             <p>
-              كل الأسامي اللي المراجع حط عليها <code class="tok">{name|...}</code> في 9 سيجمنتات هي أسامي كُتّاب مشهورين — عمر طاهر، أجاثا كريستي، أنيس منصور، نجيب محفوظ — مش شخصيات خاصة، وحسب الجايدلاينز أسامي الكُتّاب المشهورين أصلاً مابيتحطلهاش <code class="tok">name</code> tag!
-              ده غير موضع <code class="tok">[unintelligible]</code> واحد اتشال في سيجمنت 64 مع محاضرة عن سرعة <code class="tok">0.5x</code> (والرسالة نفسها بادئة بـ <code class="tok">kay rating.</code>). شكلنا محتاجين نثقّف الـ QA إن نجيب محفوظ وأجاثا كريستي كُتّاب معروفين.
+              كل الأسامي اللي QA حط عليها <code class="tok">{name|...}</code> في 9 سيجمنتات هي أسامي كُتّاب مشهورين — عمر طاهر، أجاثا كريستي، أنيس منصور، نجيب محفوظ، وموضوع <span dir="ltr">some clear speech was marked as unintelligible</span> هي some بقت تتقال علي واحده من امتي ؟. اتوقعها بصراحه من واحد مبعرفش ميت نجيب محفوظ وعامله tag name
             </p>
           </div>
 
@@ -818,8 +816,7 @@
           <div class="roast" lang="ar">
             <span class="roast-tag">// Verdict</span>
             <p>
-              عملت <code class="tok">exclude</code> للملف بالتوقيت (<code class="tok">07:41</code>) وبالاقتباس لأن نفس المتكلم اتعمل له قبلها <code class="tok">exclude</code> كـ <code class="tok">Pre-recorded audio</code>.
-              الرد في 14 دقيقة: المراجع ما جابش سيرة الـ <code class="tok">exclude</code> خالص، وركّز على شرطة في «تقولـ» ونقطة بعد «كام؟» ورقمين في أول سيجمنت، وادّاني <code class="tok">Needs fix (0.5)</code>.
+              هنا بقي قولت اتعلم من غلطي واعمل <code class="tok">exclude</code> لان دي كمان قفلت بنفس الجمله ال خدت فيلد عشانها "بشكركم جدا على الفيديو ده... ونعمل له فيديو تاني. شكرا ليكم." عملت <code class="tok">exclude</code> كـ <code class="tok">Pre-recorded audio</code>. المضحك بقي انه مجبش سيرة الـ <code class="tok">exclude</code> خالص، وركّز على شرطة في «تقولـ» ونقطة بعد «كام؟» ورقمين في أول سيجمنت، وادّاني <code class="tok">Needs fix (0.5)</code>.
             </p>
           </div>
 
@@ -874,8 +871,7 @@
           <div class="roast" lang="ar">
             <span class="roast-tag">// Verdict</span>
             <p>
-              عملت <code class="tok">exclude</code> للملف كـ <code class="tok">Failed connection</code> لأن المكالمة كلها «ألو… ألو عاملة إيه… ألو إزيك، عاملة إيه» ومفيش حوار أصلاً.
-              رجعتلي <code class="tok">Needs fix (0.5)</code> ومديح إن «النص الأساسي دقيق»، والملاحظة الوحيدة إني نسيت <code class="tok">[throat_clear]</code> عند الثانية <code class="tok">23.79</code> — الكحة طلعت أهم من إن مفيش مكالمة أصلاً.
+              عملت <code class="tok">exclude</code> لأن المكالمة كلها «ألو… ألو عاملة إيه… ألو إزيك، عاملة إيه» و <span dir="ltr">Single Speaker</span>. رجعتلي <code class="tok">Needs fix (0.5)</code> ومديح إن «النص الأساسي دقيق»، والملاحظة الوحيدة إني نسيت <code class="tok">[throat_clear]</code> عند الثانية <code class="tok">23.79</code> — طبعا طبعا ازاي انسي ال <code class="tok">throat_clear</code>.
             </p>
           </div>
 
